@@ -1,4 +1,6 @@
-import CircleShape from CircleShape
+import pygame
+
+from circleshape import CircleShape
 from constants import *
 
 class Player(CircleShape):

@@ -1,5 +1,5 @@
 import pygame
-import Player from player
+from player import Player
 from constants import *
 
 
