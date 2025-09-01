@@ -36,6 +36,12 @@ def main():
         # player.update(dt)
         # player.draw(screen)
 
+        for asteroid in asteroids:
+            if asteroid.collision_detection(player):
+                print("Game over!")
+                pygame.quit()
+                return
+
         for sprite in updatable:
             sprite.update(dt)
 
