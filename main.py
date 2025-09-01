@@ -18,7 +18,6 @@ def main():
     drawable = pygame.sprite.Group()
 
     Player.containers = (updatable, drawable)
-    Player.blue = "blue"
     player = Player(start_x, start_y)
 
 
