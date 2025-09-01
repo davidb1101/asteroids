@@ -1,5 +1,7 @@
 import pygame
+import Player from player
 from constants import *
+
 
 def main():
     pygame.init()
@@ -9,11 +11,16 @@ def main():
     screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
     clock = pygame.time.Clock()
     dt = 0
+    start_x = SCREEN_WIDTH / 2
+    start_y = SCREEN_HEIGHT / 2 
+    player = Player(start_x, start_y)
     while True:
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 return
         screen.fill((0, 0, 0))
+        player.draw(screen)
+
         pygame.display.flip()
         clock.tick(60)
         dt = clock.get_time() / 1000  # Convert milliseconds to seconds
