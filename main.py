@@ -41,10 +41,16 @@ def main():
         # player.draw(screen)
 
         for asteroid in asteroids:
+            for shot in shots:
+                if asteroid.collision_detection(shot):
+                    asteroid.split()
+                    shot.kill()
+                    break
             if asteroid.collision_detection(player):
                 print("Game over!")
                 pygame.quit()
                 return
+
 
         for sprite in updatable:
             sprite.update(dt)
